@@ -1,8 +1,8 @@
 class Palimpsest < Formula
   desc "Local-first, versioned memory for AI agents"
   homepage "https://github.com/anesthetised/palimpsest"
-  url "https://github.com/anesthetised/palimpsest/releases/download/v0.5.0/palimpsest-0.5.0.tar.gz"
-  sha256 "97d7347dacf9047ed6dd9f626fbf14f68ec919eb9498ac73ef23eb2821f7ff42"
+  url "https://github.com/anesthetised/palimpsest/releases/download/v0.6.0/palimpsest-0.6.0.tar.gz"
+  sha256 "34ff558ff9e9c2de93c2b4f81db0a61d57d6657653a76a25c16a7f725c9f2c55"
   license "AGPL-3.0-only"
 
   depends_on "rust" => :build
