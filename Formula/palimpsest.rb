@@ -1,14 +1,22 @@
 class Palimpsest < Formula
   desc "Local-first, versioned memory for AI agents"
   homepage "https://github.com/anesthetised/palimpsest"
-  url "https://github.com/anesthetised/palimpsest/releases/download/v0.7.0/palimpsest-0.7.0.tar.gz"
-  sha256 "6c6d7910f7a8c174025652be87fba73fc5218a5a59299bf266560bc7052db3c2"
+  url "https://github.com/anesthetised/palimpsest/releases/download/v0.8.0/palimpsest-0.8.0.tar.gz"
+  sha256 "1ab841a745c2ba7b451c79ce2c3059ba646f22384102172e5c327fa701f6aa08"
   license "AGPL-3.0-only"
 
   depends_on "rust" => :build
 
   def install
     system "cargo", "install", *std_cargo_args(features: "e5")
+  end
+
+  def caveats
+    <<~EOS
+      Upgrading a v0.7.0 store requires an offline transfer.
+      Export a stopped copy with v0.7.0, then restore into a new directory.
+      https://github.com/anesthetised/palimpsest/releases/tag/v0.8.0
+    EOS
   end
 
   test do
